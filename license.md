@@ -148,4 +148,4 @@ tool completely — there is no uninstaller and no registry entry.
 
 ---
 
-*rust-enhancer-pack · Updated 2026-12-13 · Shared under the MIT License*
+*rust-enhancer-pack · Updated 2026-12-14 · Shared under the MIT License*
